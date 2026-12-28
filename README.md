@@ -4,7 +4,7 @@ Online co-op about commercial diving, for 1 to 4 players. One friend runs the di
 
 ## [Download the game (Windows)](https://github.com/Wrexist/topside-game/releases/latest/download/Topside.zip)
 
-**Version 0.2.0-slice+20261226.2130** · 2026-12-27 · 1.4 GB · the link always gives the newest version
+**Version 0.2.0-slice+20261227.1854** · 2026-12-27 · 1.6 GB · the link always gives the newest version
 
 Everyone who plays together needs the same version. It is shown at the bottom right of the main menu.
 
@@ -28,7 +28,7 @@ Playing alone (**PLAY**, then **SOLO**) works without Steam.
 ## You need
 
 - Windows 10 or 11, 64-bit
-- About 5 GB of free disk space
+- About 6 GB of free disk space
 - A graphics card like a GTX 1660 or better
 - A headset with a microphone
 
