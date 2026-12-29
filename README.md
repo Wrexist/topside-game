@@ -4,7 +4,7 @@ Online co-op about commercial diving, for 1 to 4 players. One friend runs the di
 
 ## [Download the game (Windows)](https://github.com/Wrexist/topside-game/releases/latest/download/Topside.zip)
 
-**Version 0.2.0-slice+20261227.1854** · 2026-12-27 · 1.6 GB · the link always gives the newest version
+**Version 0.2.0-slice+20261229.0405** · 2026-12-29 · 1.6 GB · the link always gives the newest version
 
 Everyone who plays together needs the same version. It is shown at the bottom right of the main menu.
 
